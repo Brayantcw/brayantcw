@@ -4,12 +4,12 @@ date: 2025-10-25T12:00:00-00:00
 draft: false
 tags: ["ai", "rag", "medical-ai", "kubernetes", "airflow", "weaviate", "machine-learning", "data-engineering"]
 categories: ["ai", "data-engineering"]
-author: "Brayant Torres"
+author: "Brayan Torres"
 description: "How I built a comprehensive medical research data pipeline combining Apache Airflow, Weaviate vector database, and RAG capabilities to enable advanced medical research and patient similarity analysis."
 cover:
-    image: "<image path/url>"
-    alt: "<alt text>"
-    caption: "<text>"
+    image: ""
+    alt: ""
+    caption: ""
     relative: false
     hidden: true
 showToc: true

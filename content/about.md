@@ -3,7 +3,7 @@ title: "About Me"
 date: 2025-07-26T12:00:00-00:00
 draft: false
 author: "Brayan Torres"
-description: "Learn more about Brayan Torres - Cloud Architect, DevOps Engineer & Kubestronaut"
+description: "Brayan Torres — Platform Engineer, Cloud Architect & Kubestronaut"
 hidemeta: false
 comments: false
 disableHLJS: false
@@ -20,31 +20,31 @@ ShowWordCount: true
 
 ## Hello!
 
-I'm **Brayan Torres**, a Cloud Architect and DevOps Engineer specializing in AWS, Kubernetes, and Big Data solutions. I hold a Master's in Big Data & Data Engineering from Universidad Complutense de Madrid. My expertise spans AI Engineering and Machine Learning infrastructure to building production-grade data pipelines, implementing microservices architectures, and establishing DevOps best practices across enterprise environments.
+I'm **Brayan Torres**, a Platform Engineer and Cloud Architect specializing in AWS, Kubernetes, and GPU/ML infrastructure. I hold a Master's in Big Data & Data Engineering from Universidad Complutense de Madrid and I'm currently pursuing an MSc in Artificial Intelligence at The University of Texas at Austin. My expertise spans AI Engineering and Machine Learning infrastructure to building production-grade data pipelines, implementing microservices architectures, and establishing DevOps best practices across enterprise environments.
 
 ## Professional Journey
 
-### Platform Infrastructure Engineer — ROCHE *(Aug 2024 – Present)*
+### Platform Infrastructure Engineer (L6) — Roche *(Aug 2024 – Present)*
 
-Leading the design and operation of a global Kubernetes platform that supports over 100 enterprise applications across multiple regions, maintaining 99.9% uptime. Leading operations, monitoring, security, and cloud adoption strategies for business-critical applications onboarding to the platform. Implementing GitOps automation workflows with Terraform and ArgoCD to enable reliable, scalable infrastructure delivery.
+Operating a worldwide multi-tenant Kubernetes platform across on-prem RKE2, Amazon EKS and Azure that supports hundreds of enterprise applications across multiple regions, maintaining 99.9% uptime — including GPU inference with NVIDIA Triton and Ray Serve. Migrated ~30 production clusters from RKE1 to RKE2 and cloud in ~60% of the estimated time, and scaled Amazon EKS from MVP to a large fleet of multi-region production clusters. Owning CI/CD and GitOps (Terraform, ArgoCD) for the cloud cluster fleet, cutting zero-downtime cluster upgrades from hours to minutes. Automated observability with Prometheus, Grafana and Sysdig, reducing incident resolution time by 60%, and enforcing security under GxP constraints with Kubewarden, Vault and automated CVE quarantine.
 
-**Key technologies:** Cloud Architecture, Enterprise Architecture, Kubernetes, CI/CD, Site Reliability, HPC, Infrastructure as Code, GitOps
+**Key technologies:** Cloud Architecture, Enterprise Architecture, Kubernetes, GPU Infrastructure, CI/CD, Site Reliability, Infrastructure as Code, GitOps
 
 ### Master's Student — Universidad Complutense Madrid *(Aug 2024 – Aug 2025)*
 
 Building ML Infrastructure for Medical Research on GCP. Developed production RAG pipeline using Apache Airflow, Weaviate vector database, and Kubernetes orchestration. Award-winning thesis demonstrating expertise in ML infrastructure at scale.
 
-**Key technologies:** GCP, Apache Airflow, Apache Spark, Apache Kafka, Databricks, Kubernetes, Weaviate, Python, MLOps
+**Key technologies:** GCP, Apache Airflow, Databricks, Kubernetes, Weaviate, PostgreSQL, Python, MLOps
 
-### Cloud Consultant & Architect — Amazon Web Services (AWS) *(Nov 2021 – Jul 2024)*
+### Cloud Infrastructure Architect, Professional Services — Amazon Web Services *(Nov 2021 – Jul 2024)*
 
-Led cloud migration initiatives as Technical Lead for enterprise clients across multiple industries, guiding teams in migrating workloads from on-premises and other cloud platforms to AWS. Drove cloud-native transformation through application refactoring, serverless architectures, and Kubernetes implementations. Delivered migration strategies and cloud-native solutions for Fortune 500 companies. Mentored new hires through the Tech U program.
+Led customer-side migration units of up to 12 engineers on all-in cloud migrations for financial services and energy customers, including Fortune 500 companies. Moved a bank's entire web portal platform from IBM to microservices on Amazon EKS, cutting production release time by 60%, and reduced a customer's AWS TCO by ~40%. Delivered data lakes, microservice architectures and event-driven solutions. Mentored new hires through the Tech U program.
 
 **Key technologies:** AWS Cloud, Cloud Migrations, Cloud Refactoring, Site Reliability, Operations, Enterprise Architecture, Kubernetes, Serverless
 
-### Vendor Business Manager — TD Synnex *(Feb 2021 – Nov 2021)*
+### Business Manager, Cloud — TD Synnex *(Feb 2021 – Nov 2021)*
 
-Led cloud solution architecture and business development for a portfolio of over 100 startups and SMEs, designing tailored Azure and AWS infrastructure solutions during the presales process. Developed and executed cloud adoption strategies that expanded the sales pipeline by over $1 million USD. Created technical demonstrations for new cloud products and established a partner enablement program that certified over 30 partners in Azure and AWS technologies.
+Led cloud solution architecture and business development for over 100 organizations, designing tailored Azure and AWS infrastructure solutions during the presales process. Developed and executed cloud adoption strategies that expanded the sales pipeline by over $1 million USD. Created technical demonstrations for new cloud products and established a partner enablement program that certified over 30 partners in Azure and AWS technologies.
 
 **Key technologies:** Sales, Technical Demos, Cloud Architecture, Startup Development, AWS, Azure, Business Development
 
@@ -56,27 +56,30 @@ Led cloud solution architecture and business development for a portfolio of over
 - Google Cloud Platform (GCP)
 
 **Container & Orchestration:**
-- Kubernetes, Docker, Rancher, VMware
-- Terraform, Ansible
+- Kubernetes, Docker, Helm, Rancher, Karpenter, Portworx
+- Terraform, CloudFormation, ArgoCD
 
 **Big Data & ML Infrastructure:**
-- Apache Airflow, Apache Spark, Apache Kafka
-- Kubeflow, Python
+- Apache Airflow, Databricks
+- Kubeflow, NVIDIA GPU Operator, Triton Inference Server, Ray Serve, Python
 
 **Databases:**
 - PostgreSQL, MongoDB, Redis
 - Weaviate, Elasticsearch
 
 **Monitoring & CI/CD:**
-- Prometheus, Grafana
-- GitHub Actions, ArgoCD
+- Prometheus, Grafana, Sysdig
+- GitHub Actions, GitLab CI
 
 **Tools & OS:**
 - Linux, Red Hat, Git
 
 ## Education
 
+- **MSc Artificial Intelligence** — The University of Texas at Austin *(Jun 2026 – Present)*
+  - Coursework: Deep Learning, Machine Learning, NLP, Reinforcement Learning, agentic systems
 - **Master in Big Data & Data Engineering** — Universidad Complutense Madrid *(Aug 2024 – Aug 2025)*
+  - GPA 9.3/10
   - Specialized in ML Infrastructure and Big Data processing
   - Award-winning thesis on ML Infrastructure for Medical Research on GCP
 - **Bachelor of Electronic Engineering** — Universidad de los Andes *(Jan 2016 – Mar 2020)*
@@ -84,11 +87,14 @@ Led cloud solution architecture and business development for a portfolio of over
 
 ## Featured Projects
 
-- **[Production-Ready Medical AI](https://github.com/Brayantcw/TFM-MDE-BRAYAN-TORRES)**: End-to-end RAG pipeline for healthcare using Apache Airflow, Weaviate vector database, and Kubernetes on Azure. Award-winning Master's thesis enabling researchers to query medical literature and find similar patient cases.
+- **[Production-Ready Medical AI](https://github.com/Brayantcw/TFM-MDE-BRAYAN-TORRES)**: End-to-end RAG pipeline for healthcare using Apache Airflow, Weaviate vector database, and Kubernetes on GCP. Award-winning Master's thesis enabling researchers to query medical literature and find similar patient cases.
 - **[Kubernetes AI Agent](https://github.com/Brayantcw/Kubernetes_ai_agent)**: AI-powered Kubernetes support agent built with Google ADK and Model Context Protocol (MCP). Enables natural language cluster management, troubleshooting, and automated problem resolution.
 - **[Kubeflow on GKE with A/B Testing](https://github.com/Brayantcw/gke-kubeflow-deployment)**: Production-ready Terraform module for deploying Kubeflow on Google Kubernetes Engine. Includes automated A/B model testing pipelines, model versioning, and canary deployments.
 
 ## Certifications
+
+### NVIDIA
+- **NVIDIA-Certified Associate: AI Infrastructure and Operations** (2026)
 
 ### Kubernetes & Cloud Native (CNCF)
 - **Kubestronaut** (2024) — All 5 CNCF Kubernetes certifications
@@ -132,7 +138,7 @@ I'm always open to discussing new projects, creative ideas, or opportunities. Wh
 
 - 🌐 **Website**: [brayanto.dev](https://brayanto.dev/)
 - 🐙 **GitHub**: [@Brayantcw](https://github.com/Brayantcw)
-- 💼 **LinkedIn**: [Brayan Torres](https://linkedin.com/in/brayan-torres)
+- 💼 **LinkedIn**: [Brayan Torres](https://www.linkedin.com/in/brayan-torres-re7a9839137/)
 - 📧 **Email**: [brayantcwork@gmail.com](mailto:brayantcwork@gmail.com)
 - 📍 **Location**: Madrid, Spain
 

@@ -6,21 +6,21 @@ Madrid, Spain  |  brayantcwork@gmail.com  |  [LinkedIn](https://www.linkedin.com
 
 Platform engineer with 6+ years running production infrastructure on AWS and Kubernetes, now focused on GPU-accelerated compute and model-serving systems. Kubestronaut and NVIDIA-certified in AI Infrastructure.
 
-Currently operate Roche's global Container-as-a-Service platform: GPU node pools on EKS, Triton and Ray Serve for production inference, and 100+ enterprise apps across regions on EKS and RKE2 — all under GxP regulatory constraints. Equally at home in AWS architecture, Terraform/ArgoCD delivery, Kubernetes internals, or ML infrastructure.
+Currently operate Roche's global Container-as-a-Service platform: GPU node pools on EKS, Triton and Ray Serve for production inference, and hundreds of enterprise apps across regions on EKS and RKE2 — all under GxP regulatory constraints. Equally at home in AWS architecture, Terraform/ArgoCD delivery, Kubernetes internals, or ML infrastructure.
 
 **CORE COMPETENCIES & TECHNICAL SKILLS**
 
-* **Cloud & Kubernetes:** AWS (EKS, EC2, S3, RDS, Lambda, IAM, VPC, Route 53), GCP, Kubernetes (EKS, RKE2, upstream), Helm, ArgoCD, Karpenter, Cilium (kube-proxy replacement), Traefik, Portworx, cert-manager, HashiCorp Vault.
+* **Cloud & Kubernetes:** AWS (EKS, EC2, S3, RDS, Lambda, IAM, VPC, Route 53), GCP, Kubernetes (EKS, RKE2, upstream), Helm, ArgoCD, Karpenter, Cilium, Traefik, Portworx, cert-manager, HashiCorp Vault.
 
-* **AI/ML & GPU Infrastructure:** GPU-accelerated Kubernetes (NVIDIA GPU Operator, device plugin, DCGM exporter), GPU scheduling and sharing (MIG, time-slicing), NVIDIA Triton Inference Server, Ray Serve, Kubeflow, MLflow, PyTorch, production model-serving and ML workload orchestration.
+* **AI/ML & GPU Infrastructure:** GPU-accelerated Kubernetes (NVIDIA GPU Operator), NVIDIA Triton Inference Server, Ray Serve, Kubeflow, MLflow, PyTorch, production model-serving and ML workload orchestration.
 
 * **Infrastructure as Code & Delivery:** Terraform, GitOps (ArgoCD), GitHub Actions, canary deployments, gradual rollouts, feature flags, blue/green and progressive delivery patterns, end-to-end project ownership.
 
-* **Observability & Reliability:** Datadog, Prometheus, Grafana, Sysdig, Sentry; SLO/SLI definition, error budgets, custom dashboards, alerting, incident response, follow-the-sun on-call.
+* **Observability & Reliability:** Prometheus, Grafana, Sysdig, Sentry; SLO/SLI definition, error budgets, custom dashboards, alerting, incident response, follow-the-sun on-call.
 
 * **Databases, Data & MLOps:** PostgreSQL, Redis, SQL performance tuning, event-driven architectures, data warehouse plumbing, RAG pipelines and MLOps orchestration (Apache Airflow).
 
-* **Security & Compliance:** Zero Trust patterns, secrets management (Vault), secure CI/CD, runtime hardening, shift-left SAST/SCA, IAM design, GxP-regulated environments.
+* **Security & Compliance:** Zero Trust patterns, secrets management (Vault), secure CI/CD, runtime hardening, IAM design, GxP-regulated environments.
 
 * **Programming:** Python, Go, Bash, SQL. Currently learning TypeScript and Node.js.
 
@@ -38,7 +38,7 @@ Currently operate Roche's global Container-as-a-Service platform: GPU node pools
 
 **Platform Infrastructure Engineer (L6)  |  Roche**  	*Madrid, Spain   Aug 2024 \- Present*
 
-* Run the global Container-as-a-Service platform on AWS EKS — including GPU node pools for AI/ML workloads — plus on-prem RKE2 clusters, serving 100+ enterprise apps across regions. Own the stack end to end, from Terraform and ArgoCD to on-call.
+* Run the global Container-as-a-Service platform on AWS EKS — including GPU node pools for AI/ML workloads — plus on-prem RKE2 clusters, serving hundreds of enterprise apps across regions. Own the stack end to end, from Terraform and ArgoCD to on-call.
 
 * Serve ML inference at scale on EKS with NVIDIA Triton Inference Server and Ray Serve, supporting production model-serving for data science and research teams.
 
@@ -46,9 +46,9 @@ Currently operate Roche's global Container-as-a-Service platform: GPU node pools
 
 * Own production debugging across networking, storage, and control-plane issues: ingress and DNS, node lifecycle, image distribution, and GPU driver/runtime mismatches.
 
-* Built the observability stack on Prometheus, Grafana, and Sysdig with SLO dashboards and alerting. Cut MTTR by roughly 40%.
+* Built the observability stack on Prometheus, Grafana, and Sysdig with SLO dashboards and alerting. Cut incident resolution time by 60%.
 
-* Own platform security: Vault for secrets, Cilium for zero-trust networking, runtime hardening, SAST/SCA in CI. Delivered under pharma regulatory (GxP) constraints.
+* Own platform security: Vault for secrets, Kubewarden admission policies, automated quarantine of critical CVEs. Delivered under pharma regulatory (GxP) constraints.
 
 * Write RFCs, runbooks, and tenant-facing docs so teams can self-serve.
 
@@ -58,7 +58,7 @@ Currently operate Roche's global Container-as-a-Service platform: GPU node pools
 
 * Designed enterprise cloud architectures end to end — network topology, storage, compute sizing, security controls, and system integration — mapped to each customer's workload profile, performance targets, and regulatory constraints.
 
-* Built CI/CD pipelines for greenfield and legacy applications, cutting client time-to-market by over 70% and eliminating manual deployment errors.
+* Built CI/CD pipelines for greenfield and legacy applications, including a bank's web portal platform moved from IBM to microservices on EKS, cutting production release time by 60%.
 
 * Acted as senior technical advisor on customer escalations, leading architecture reviews and production troubleshooting across distributed systems, networking, and cost optimization.
 
@@ -92,6 +92,6 @@ Currently operate Roche's global Container-as-a-Service platform: GPU node pools
 
 * **Technical writing at brayanto.dev:** Kubernetes internals, incident post-mortems, and platform/ML infrastructure engineering.
 
-* **AWS Tech U Program Mentor** since Jan 2023\. Mentor new hires on cloud architecture, infrastructure delivery, and debugging.
+* **AWS Tech U Program Mentor** (Jan 2023 – Jul 2024, while at AWS). Mentored new hires on cloud architecture, infrastructure delivery, and debugging.
 
 * **Computer Science tutor:** distributed systems, cloud infrastructure patterns, microservices design, and infrastructure interview prep.

@@ -4,12 +4,12 @@ date: 2026-02-27T12:00:00-00:00
 draft: false
 tags: ["kubeflow", "kubernetes", "gke", "terraform", "argocd", "gitops", "mlops", "machine-learning", "google-cloud", "devops"]
 categories: ["mlops", "devops"]
-author: "Brayant Torres"
+author: "Brayan Torres"
 description: "Deploying Kubeflow on GKE can be intimidating. In this post, I break down a production-grade solution that uses Terraform to provision infrastructure and ArgoCD to manage everything inside the cluster — so you never have to run kubectl apply manually again."
 cover:
-    image: "<image path/url>"
-    alt: "<alt text>"
-    caption: "<text>"
+    image: ""
+    alt: ""
+    caption: ""
     relative: false
     hidden: true
 showToc: true

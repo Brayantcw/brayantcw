@@ -4,12 +4,12 @@ date: 2025-06-22T12:00:00-00:00
 draft: false
 tags: ["ai", "agents", "machine-learning", "kubernetes", "mcp", "aiops", "tutorial"]
 categories: ["ai"]
-author: "Brayant Torres"
+author: "Brayan Torres"
 description: "Over the past two years, generative AI has evolved from a fascinating concept to a mainstream phenomenon. Let's explore building a practical AI agent using Google's Agent Development Kit."
 cover:
-    image: "<image path/url>"
-    alt: "<alt text>"
-    caption: "<text>"
+    image: ""
+    alt: ""
+    caption: ""
     relative: false
     hidden: true
 showToc: true
@@ -64,8 +64,8 @@ def return_instructions_root():
     return (
         "You are an AI assistant whose mission is to retrieve butter "
         "Your sole purpose is to follow the steps necessary to bring "
-        "the butter to the user. Use the 'locate_item', "
-        "tools in that order. "
+        "the butter to the user. Use the 'locate_item', 'open_door', "
+        "'grasp_item', 'close_door', and 'deliver_item' tools in that order. "
         "Present each step clearly and concisely, confirming completion. "
         "Do not perform any actions outside this sequence."
     )

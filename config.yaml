@@ -1,14 +1,14 @@
 baseURL: 'https://brayantcw.github.io/brayantcw'
 languageCode: 'en-us'
-title: 'Brayant Torres - AI Engineering Blog'
+title: 'Brayan Torres — Cloud & AI Infrastructure Blog'
 theme: 'PaperMod'
 
 params:
   env: production
-  title: "Brayant Torres"
-  description: "Cloud Architect | DevOps Engineer | Kubestronaut | AI & ML Infrastructure"
-  keywords: [AI, Machine Learning, Deep Learning, Engineering, Blog]
-  author: "Brayant Torres"
+  title: "Brayan Torres"
+  description: "Platform Engineer | Kubernetes & GPU Infrastructure | Kubestronaut | AI & ML Infrastructure"
+  keywords: [Kubernetes, Platform Engineering, MLOps, AWS, GPU, AI, Machine Learning, Deep Learning, Engineering, Blog]
+  author: "Brayan Torres"
   DateFormat: "January 2, 2006"
   defaultTheme: auto
   disableThemeToggle: false
@@ -32,29 +32,18 @@ params:
   assets:
     disableHLJS: true
     disableFingerprinting: true
-    favicon: "<link / abs url>"
-    favicon16x16: "<link / abs url>"
-    favicon32x32: "<link / abs url>"
-    apple_touch_icon: "<link / abs url>"
-    safari_pinned_tab: "<link / abs url>"
 
   label:
-    text: "Brayant Torres"
-    icon: /apple-touch-icon.png
-    iconHeight: 35
+    text: "Brayan Torres"
 
   profileMode:
     enabled: false
-    title: "Brayant Torres"
-    subtitle: "Cloud Architect | DevOps Engineer | Kubestronaut | AI & ML Infrastructure"
-    imageUrl: "<image link>"
-    imageWidth: 120
-    imageHeight: 120
-    imageTitle: my image
+    title: "Brayan Torres"
+    subtitle: "Platform Engineer | Kubernetes & GPU Infrastructure | Kubestronaut | AI & ML Infrastructure"
 
   homeInfoParams:
     Title: "Hi there! 👋"
-    Content: "Welcome to my technical blog! I'm a Cloud Architect and DevOps Engineer specialized in AWS cloud infrastructure, Kubernetes orchestration, and Big Data engineering. With 6+ years of experience at top industry companies including Amazon Web Services and Roche, I share practical insights on building scalable production systems. As an AWS Certified Cloud Architect and Kubestronaut, I write about cloud-native architectures, MLOps pipelines, AI agents, Kubernetes patterns, and DevSecOps best practices."
+    Content: "Welcome to my technical blog! I'm a Platform Infrastructure Engineer at Roche, running a global multi-tenant Kubernetes platform across on-prem RKE2, Amazon EKS and Azure, including GPU inference with Triton and Ray Serve. Previously I was a Cloud Infrastructure Architect at AWS Professional Services, leading enterprise migrations. Kubestronaut and NVIDIA-Certified Associate in AI Infrastructure and Operations. I write about Kubernetes platforms, GPU inference, MLOps pipelines, and AI agents."
 
   socialIcons:
     - name: globe
@@ -62,13 +51,9 @@ params:
     - name: github
       url: "https://github.com/Brayantcw"
     - name: linkedin
-      url: "https://linkedin.com/in/brayan-torres"
+      url: "https://www.linkedin.com/in/brayan-torres-re7a9839137/"
     - name: email
       url: "mailto:brayantcwork@gmail.com"
-
-  analytics:
-    google:
-      SiteVerificationTag: "XYZabc"
 
   cover:
     hidden: true
