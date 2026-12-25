@@ -1,14 +1,66 @@
-# Brayan Torres
+# Hi, I'm Brayan
 
-**Platform Engineer — Kubernetes, GPU inference & cloud infrastructure** · Madrid, Spain
+**I run Kubernetes platforms by day and build open-source tools for them in Rust.**
 
-I run Roche's global multi-tenant Kubernetes platform: hundreds of enterprise apps across on-prem RKE2, Amazon EKS and Azure, multi-region at 99.9% uptime, including production GPU inference with Triton and Ray Serve. Previously a Cloud Infrastructure Architect at AWS Professional Services, leading enterprise migrations for financial services and energy customers.
+Platform Engineer at Roche, working on Kubernetes, GPU inference and cloud infrastructure. Previously at AWS Professional Services. **Kubestronaut** and **NVIDIA-Certified Associate: AI Infrastructure & Operations**, based in Madrid, Spain.
 
-**Kubestronaut** (CKA, CKAD, CKS, KCNA, KCSA) · **NVIDIA-Certified Associate: AI Infrastructure & Operations**
+[Website](https://brayanto.dev) · [Blog](https://brayanto.dev/blog) · [LinkedIn](https://www.linkedin.com/in/brayan-torres-re7a9839137/) · [Credly](https://www.credly.com/users/brayan-andres-torres-contreras) · [Email](mailto:brayantcwork@gmail.com)
 
-[LinkedIn](https://www.linkedin.com/in/brayan-torres-re7a9839137/) · [brayanto.dev](https://brayanto.dev) · [Blog](https://brayanto.dev/blog) · [Tech blog](https://brayantcw.github.io/brayantcw/) · [Credly](https://www.credly.com/users/brayan-andres-torres-contreras) · [Email](mailto:brayantcwork@gmail.com)
+<p align="center">
+  <a href="https://github.com/Brayantcw?tab=overview">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Brayantcw/brayantcw/output/contributions-dark.svg"/>
+      <img src="https://raw.githubusercontent.com/Brayantcw/brayantcw/output/contributions-light.svg" alt="My GitHub contributions over the last year" width="100%"/>
+    </picture>
+  </a>
+</p>
 
-## Highlights
+## Latest project: [kroak](https://github.com/Brayantcw/kroak)
+
+**A fast terminal UI for Kubernetes and an alternative to k9s, written in Rust for big clusters.**
+
+<p align="center">
+  <a href="https://github.com/Brayantcw/kroak"><img src="https://raw.githubusercontent.com/Brayantcw/kroak/main/assets/demo.gif" alt="kroak filtering pods, following merged logs and showing the service map" width="850"/></a>
+</p>
+
+- **Light on big clusters:** under 40 MB of memory with 10,000 simulated pods on a local cluster ([how it was measured](https://github.com/Brayantcw/kroak#quick-on-big-clusters))
+- **See the whole cluster:** a map of every node, and a map of traffic from ingress to pods that shows what is broken
+- **Work without leaving it:** merged logs, shells, port-forwards, and a diff before any edit is saved
+
+```sh
+brew install brayantcw/tap/kroak
+kroak --read-only
+```
+
+## Projects
+
+**Tools**
+
+* [kroak](https://github.com/Brayantcw/kroak) - fast Kubernetes terminal UI in Rust, with live resources, merged logs, shells and service maps
+* [RustyDraw](https://github.com/Brayantcw/RustyDraw) - native macOS app and Rust CLI for architecture diagrams you can draw, generate from code, or edit with AI agents over MCP
+* [simple-mac-claude-usage](https://github.com/Brayantcw/simple-mac-claude-usage) - tiny macOS menu bar app in Swift that shows Claude plan limits and Claude Code token use
+
+**AI infrastructure on Kubernetes**
+
+* [local-k8s-ai-environment](https://github.com/Brayantcw/local-k8s-ai-environment) - NVIDIA GPU passthrough into pods on a local kind cluster, checked with a CUDA smoke test
+* [gke-kubeflow-deployment](https://github.com/Brayantcw/gke-kubeflow-deployment) - Kubeflow on a private GKE cluster, with Terraform for the cloud and ArgoCD for everything inside
+* [kserve_k8s_setup](https://github.com/Brayantcw/kserve_k8s_setup) - model inference on EKS with KServe, Karpenter, load tests and autoscaling on custom metrics
+* [local-ai-agent](https://github.com/Brayantcw/local-ai-agent) - AI agent on a local cluster with Ollama, FastAPI, Grafana dashboards and Kyverno policies
+* [Model-testing](https://github.com/Brayantcw/Model-testing) - A/B testing for ML models with KServe canary traffic and Kubeflow Pipelines
+* [local_mlops](https://github.com/Brayantcw/local_mlops) - Kubeflow Pipelines, MLflow and MinIO on your laptop with one `make up`
+* [Medical RAG pipeline](https://github.com/Brayantcw/TFM-MDE-BRAYAN-TORRES) - award-winning master's thesis: search and question answering over medical research with Airflow and Weaviate
+
+## Writing
+
+* [Does telling a skin-cancer model where to look actually help?](https://brayanto.dev/blog/mask-guided-skin-lesion-classification) - a walkthrough of my CSML 2026 paper
+* [Building a solid EKS Terraform module: from networking to zero-downtime upgrades](https://brayanto.dev/blog/building-solid-eks-terraform-module)
+* [Building an end-to-end AI agent on Kubernetes](https://brayanto.dev/blog/local-ai-agent-kubernetes)
+* [ML inference on EKS with KServe: autoscaling, monitoring and tradeoffs](https://brayanto.dev/blog/kserve-eks-ml-inference)
+* [Production-ready Kubeflow on GKE with Terraform and ArgoCD](https://brayanto.dev/blog/gke-kubeflow-gitops)
+
+[All posts](https://brayanto.dev/blog)
+
+## Day job highlights
 
 - Migrated **~30 production clusters** from RKE1 to RKE2 and cloud in **~60% of the estimated time**.
 - Scaled Amazon EKS from MVP to a **large fleet of multi-region production clusters**; moved internal customers on-prem → EKS in 3 months with cutovers in seconds.
@@ -16,21 +68,7 @@ I run Roche's global multi-tenant Kubernetes platform: hundreds of enterprise ap
 - Automated observability with 100% infra coverage: **incident resolution time −60%**.
 - AWS: led migration teams of **up to 12 engineers**; moved a bank's web platform from IBM to EKS microservices (**release time −60%**); cut a customer's AWS TCO by **~40%**.
 
-## What I work on
-
-**GPU-accelerated Kubernetes** — NVIDIA GPU Operator on GPU node pools; Triton Inference Server and Ray Serve for production inference, plus ML training workloads.
-
-**Capacity and cost** — Karpenter tuning across GPU-backed NodePools: consolidation, disruption budgets, workload density. Throughput for high-compute ML jobs against reliability and GPU spend.
-
-**Platform delivery** — Terraform modules for EKS adopted organization-wide, GitOps with ArgoCD, and CI/CD that owns the cloud cluster fleet lifecycle.
-
-**Security under GxP** — Kubewarden admission and mutation policies (no root, no privilege escalation), vulnerability scanning reported to app owners, automated quarantine of critical CVEs, Vault for secrets.
-
-**Observability** — Prometheus, Grafana and Sysdig with SLO dashboards and automated alerting.
-
-**The unglamorous half** — ingress and DNS, node lifecycle, image distribution, control-plane failures, and GPU driver/runtime mismatches.
-
-## The stack I operate
+## Stack
 
 **Platform & compute**
 
@@ -67,13 +105,33 @@ I run Roche's global multi-tenant Kubernetes platform: hundreds of enterprise ap
 **Data & languages**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,go,bash,postgres,redis" alt="Python, Go, Bash, PostgreSQL, Redis" height="42"/>
+  <img src="https://skillicons.dev/icons?i=rust,python,go,bash,postgres,redis" alt="Rust, Python, Go, Bash, PostgreSQL, Redis" height="42"/>
 </p>
 <p>
   <img src="https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white" alt="Apache Airflow"/>
 </p>
 
-## Experience
+## Background
+
+<details>
+<summary><b>What I work on</b></summary>
+
+**GPU-accelerated Kubernetes** — NVIDIA GPU Operator on GPU node pools; Triton Inference Server and Ray Serve for production inference, plus ML training workloads.
+
+**Capacity and cost** — Karpenter tuning across GPU-backed NodePools: consolidation, disruption budgets, workload density. Throughput for high-compute ML jobs against reliability and GPU spend.
+
+**Platform delivery** — Terraform modules for EKS adopted organization-wide, GitOps with ArgoCD, and CI/CD that owns the cloud cluster fleet lifecycle.
+
+**Security under GxP** — Kubewarden admission and mutation policies (no root, no privilege escalation), vulnerability scanning reported to app owners, automated quarantine of critical CVEs, Vault for secrets.
+
+**Observability** — Prometheus, Grafana and Sysdig with SLO dashboards and automated alerting.
+
+**The unglamorous half** — ingress and DNS, node lifecycle, image distribution, control-plane failures, and GPU driver/runtime mismatches.
+
+</details>
+
+<details>
+<summary><b>Experience</b>: Roche, AWS, TD Synnex</summary>
 
 ### Platform Infrastructure Engineer (L6) @ Roche · Madrid · Aug 2024 – Present
 
@@ -96,7 +154,22 @@ I run Roche's global multi-tenant Kubernetes platform: hundreds of enterprise ap
 - Built a partner program that certified **30+ partners**.
 - Previously Presales Trainee, Cloud (Mar 2020 – Feb 2021).
 
-## Certifications
+</details>
+
+<details>
+<summary><b>Education</b>: MSc Artificial Intelligence at UT Austin (in progress)</summary>
+
+**MSc Artificial Intelligence** — The University of Texas at Austin · Jun 2026 – Present
+Coursework: Deep Learning, Machine Learning, NLP, Reinforcement Learning, agentic systems.
+
+**Master in Big Data & Data Engineering** — Universidad Complutense de Madrid · Aug 2024 – Aug 2025 · GPA 9.3/10
+Award-winning thesis: production RAG pipeline for pharmaceutical/medical research on GCP — Airflow, Weaviate, PostgreSQL, Kubernetes.
+
+**BSc Electronic Engineering** — Universidad de los Andes, Colombia · Jan 2016 – Mar 2020
+
+</details>
+
+### Certifications
 
 <details>
 <summary><b>NVIDIA</b> (1)</summary>
@@ -160,7 +233,7 @@ I run Roche's global multi-tenant Kubernetes platform: hundreds of enterprise ap
 
 | Certification | Badge | Year |
 |--------------|-------|------|
-| **HashiCorp Certified: Terraform Associate (003)** | <img src="https://images.credly.com/images/0dc62494-dc94-469a-83af-e35309f27356/blob" width="60"/> | 2024 |
+| **HashiCorp Certified: Terraform Associate (003)** | <img src="https://images.credly.com/images/6727cc49-654e-4d0d-8f17-0baa5e1be7f1/blob" width="60"/> | 2024 |
 
 </details>
 
@@ -169,24 +242,3 @@ I run Roche's global multi-tenant Kubernetes platform: hundreds of enterprise ap
     <img src="https://img.shields.io/badge/View_All_Certifications-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="View All on Credly"/>
   </a>
 </p>
-
-## Education
-
-**MSc Artificial Intelligence** — The University of Texas at Austin · Jun 2026 – Present
-Coursework: Deep Learning, Machine Learning, NLP, Reinforcement Learning, agentic systems.
-
-**Master in Big Data & Data Engineering** — Universidad Complutense de Madrid · Aug 2024 – Aug 2025 · GPA 9.3/10
-Award-winning thesis: production RAG pipeline for pharmaceutical/medical research on GCP — Airflow, Weaviate, PostgreSQL, Kubernetes.
-
-**BSc Electronic Engineering** — Universidad de los Andes, Colombia · Jan 2016 – Mar 2020
-
-## Currently
-
-Writing up Kubernetes internals and incident post-mortems at [brayanto.dev/blog](https://brayanto.dev/blog).
-
-Mentored engineers in the AWS Tech U program while at AWS (2023–2024).
-
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/brayan-torres-re7a9839137/) · [brayanto.dev](https://brayanto.dev) · [Blog](https://brayanto.dev/blog) · [Credly](https://www.credly.com/users/brayan-andres-torres-contreras) · brayantcwork@gmail.com
-
