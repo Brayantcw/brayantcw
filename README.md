@@ -1,8 +1,12 @@
 # Hi, I'm Brayan
 
-**I run Kubernetes platforms by day and build open-source tools for them in Rust.**
+**Platform and Cloud Engineer. I run Kubernetes platforms by day and build open-source tools for them in Rust.**
 
-Platform Engineer at Roche, working on Kubernetes, GPU inference and cloud infrastructure. Previously at AWS Professional Services. **Kubestronaut** and **NVIDIA-Certified Associate: AI Infrastructure & Operations**, based in Madrid, Spain.
+- **Now:** Platform Infrastructure Engineer at **Roche**, working on Kubernetes, GPU inference and cloud infrastructure
+- **Before:** Cloud Infrastructure Architect at **Amazon Web Services**, leading enterprise cloud migrations for banks and energy companies
+- **Certified:** Kubestronaut, AWS DevOps Engineer Professional, Azure Solutions Architect Expert, and NVIDIA AI Infrastructure and Operations
+
+Based in Madrid, Spain.
 
 [Website](https://brayanto.dev) · [Blog](https://brayanto.dev/blog) · [LinkedIn](https://www.linkedin.com/in/brayan-torres-re7a9839137/) · [Credly](https://www.credly.com/users/brayan-andres-torres-contreras) · [Email](mailto:brayantcwork@gmail.com)
 
