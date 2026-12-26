@@ -1,4 +1,4 @@
-My name is Brayan Torres and this is my personal development space. I'm a platform and cloud engineer in Madrid: I run Kubernetes and GPU platforms at Roche, and before that I was a cloud architect at AWS. I'm also a Kubestronaut, and I build open-source tools in Rust. I share longer write-ups on my [blog](https://brayanto.dev/blog).
+My name is Brayan Torres and this is my personal development space. I'm a platform and cloud engineer, ex-AWS and Kubestronaut, running Kubernetes and GPU platforms at Roche. I'm an AI enthusiast moving deeper into agentic AI, and I love open source. I share longer write-ups on my [blog](https://brayanto.dev/blog).
 
 Here are a few of my recent projects:
 
