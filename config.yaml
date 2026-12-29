@@ -1,12 +1,12 @@
 baseURL: 'https://brayantcw.github.io/brayantcw'
 languageCode: 'en-us'
-title: 'Brayan Torres — Cloud & AI Infrastructure Blog'
+title: 'Brayan Torres | Platform Engineer — Kubernetes & AI Infrastructure'
 theme: 'PaperMod'
 
 params:
   env: production
   title: "Brayan Torres"
-  description: "Platform Engineer | Kubernetes & GPU Infrastructure | Kubestronaut | AI & ML Infrastructure"
+  description: "Brayan Torres, platform engineer at Roche. Engineering notes on Kubernetes, GPU infrastructure and model serving."
   keywords: [Kubernetes, Platform Engineering, MLOps, AWS, GPU, AI, Machine Learning, Deep Learning, Engineering, Blog]
   author: "Brayan Torres"
   DateFormat: "January 2, 2006"
@@ -39,11 +39,11 @@ params:
   profileMode:
     enabled: false
     title: "Brayan Torres"
-    subtitle: "Platform Engineer | Kubernetes & GPU Infrastructure | Kubestronaut | AI & ML Infrastructure"
+    subtitle: "Platform Engineer — Kubernetes & AI Infrastructure"
 
   homeInfoParams:
     Title: "Hi there! 👋"
-    Content: "Welcome to my technical blog! I'm a Platform Infrastructure Engineer at Roche, running a global multi-tenant Kubernetes platform across on-prem RKE2, Amazon EKS and Azure, including GPU inference with Triton and Ray Serve. Previously I was a Cloud Infrastructure Architect at AWS Professional Services, leading enterprise migrations. Kubestronaut and NVIDIA-Certified Associate in AI Infrastructure and Operations. I write about Kubernetes platforms, GPU inference, MLOps pipelines, and AI agents."
+    Content: "I’m a platform engineer at Roche. I work on Kubernetes and GPU infrastructure for training and inference. I write about the tools I build, the problems I run into and how I investigate them."
 
   socialIcons:
     - name: globe

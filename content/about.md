@@ -3,7 +3,7 @@ title: "About Me"
 date: 2025-07-26T12:00:00-00:00
 draft: false
 author: "Brayan Torres"
-description: "Brayan Torres — Platform Engineer, Cloud Architect & Kubestronaut"
+description: "Brayan Torres | Platform Engineer — Kubernetes & AI Infrastructure"
 hidemeta: false
 comments: false
 disableHLJS: false
@@ -18,23 +18,21 @@ ShowWordCount: true
 
 # About Brayan Torres
 
-## Hello!
+## Platform Engineer — Kubernetes & AI Infrastructure
 
-I'm **Brayan Torres**, a Platform Engineer and Cloud Architect specializing in AWS, Kubernetes, and GPU/ML infrastructure. I hold a Master's in Big Data & Data Engineering from Universidad Complutense de Madrid and I'm currently pursuing an MSc in Artificial Intelligence at The University of Texas at Austin. My expertise spans AI Engineering and Machine Learning infrastructure to building production-grade data pipelines, implementing microservices architectures, and establishing DevOps best practices across enterprise environments.
+I'm Brayan, a platform engineer based in Madrid. At Roche, I work on Kubernetes and GPU infrastructure for training and inference. Before that, I helped banks and energy companies move applications to AWS.
 
-## Professional Journey
+I build open-source tools to make my work easier. I’m also studying artificial intelligence at The University of Texas at Austin.
+
+## Experience
 
 ### Platform Infrastructure Engineer (L6) — Roche *(Aug 2024 – Present)*
 
-Operating a worldwide multi-tenant Kubernetes platform across on-prem RKE2, Amazon EKS and Azure that supports hundreds of enterprise applications across multiple regions, maintaining 99.9% uptime — including GPU inference with NVIDIA Triton and Ray Serve. Migrated ~30 production clusters from RKE1 to RKE2 and cloud in ~60% of the estimated time, and scaled Amazon EKS from MVP to a large fleet of multi-region production clusters. Owning CI/CD and GitOps (Terraform, ArgoCD) for the cloud cluster fleet, cutting zero-downtime cluster upgrades from hours to minutes. Automated observability with Prometheus, Grafana and Sysdig, reducing incident resolution time by 60%, and enforcing security under GxP constraints with Kubewarden, Vault and automated CVE quarantine.
+My team runs a shared Kubernetes platform across our data centers, AWS and Azure. Hundreds of applications run on it. I configured NVIDIA GPU Operator and support training and inference workloads on EKS with NVIDIA Triton and Ray.
+
+I led the migration of about 30 production clusters from RKE1 to RKE2 and cloud environments. I also automated upgrades with Terraform and Argo CD, cutting the time from hours to minutes without taking applications offline.
 
 **Key technologies:** Cloud Architecture, Enterprise Architecture, Kubernetes, GPU Infrastructure, CI/CD, Site Reliability, Infrastructure as Code, GitOps
-
-### Master's Student — Universidad Complutense Madrid *(Aug 2024 – Aug 2025)*
-
-Building ML Infrastructure for Medical Research on GCP. Developed production RAG pipeline using Apache Airflow, Weaviate vector database, and Kubernetes orchestration. Award-winning thesis demonstrating expertise in ML infrastructure at scale.
-
-**Key technologies:** GCP, Apache Airflow, Databricks, Kubernetes, Weaviate, PostgreSQL, Python, MLOps
 
 ### Cloud Infrastructure Architect, Professional Services — Amazon Web Services *(Nov 2021 – Jul 2024)*
 
@@ -48,7 +46,7 @@ Led cloud solution architecture and business development for over 100 organizati
 
 **Key technologies:** Sales, Technical Demos, Cloud Architecture, Startup Development, AWS, Azure, Business Development
 
-## Technical Skills
+## Technologies
 
 **Cloud Platforms:**
 - Amazon Web Services (AWS)
@@ -57,11 +55,11 @@ Led cloud solution architecture and business development for over 100 organizati
 
 **Container & Orchestration:**
 - Kubernetes, Docker, Helm, Rancher, Karpenter, Portworx
-- Terraform, CloudFormation, ArgoCD
+- Terraform, CloudFormation, Argo CD
 
 **Big Data & ML Infrastructure:**
 - Apache Airflow, Databricks
-- Kubeflow, NVIDIA GPU Operator, Triton Inference Server, Ray Serve, Python
+- Kubeflow, NVIDIA GPU Operator, Triton Inference Server, Ray, Python
 
 **Databases:**
 - PostgreSQL, MongoDB, Redis
@@ -76,20 +74,22 @@ Led cloud solution architecture and business development for over 100 organizati
 
 ## Education
 
-- **MSc Artificial Intelligence** — The University of Texas at Austin *(Jun 2026 – Present)*
+- **Master of Artificial Intelligence** — The University of Texas at Austin *(Jun 2026 – Present)*
   - Coursework: Deep Learning, Machine Learning, NLP, Reinforcement Learning, agentic systems
 - **Master in Big Data & Data Engineering** — Universidad Complutense Madrid *(Aug 2024 – Aug 2025)*
   - GPA 9.3/10
   - Specialized in ML Infrastructure and Big Data processing
-  - Award-winning thesis on ML Infrastructure for Medical Research on GCP
+  - Award-winning thesis on searching PubMed papers and synthetic patient records
 - **Bachelor of Electronic Engineering** — Universidad de los Andes *(Jan 2016 – Mar 2020)*
   - Major in Electronic and Computer Engineering with focus on software systems and infrastructure
 
-## Featured Projects
+## Selected work
 
-- **[Production-Ready Medical AI](https://github.com/Brayantcw/TFM-MDE-BRAYAN-TORRES)**: End-to-end RAG pipeline for healthcare using Apache Airflow, Weaviate vector database, and Kubernetes on GCP. Award-winning Master's thesis enabling researchers to query medical literature and find similar patient cases.
-- **[Kubernetes AI Agent](https://github.com/Brayantcw/Kubernetes_ai_agent)**: AI-powered Kubernetes support agent built with Google ADK and Model Context Protocol (MCP). Enables natural language cluster management, troubleshooting, and automated problem resolution.
-- **[Kubeflow on GKE with A/B Testing](https://github.com/Brayantcw/gke-kubeflow-deployment)**: Production-ready Terraform module for deploying Kubeflow on Google Kubernetes Engine. Includes automated A/B model testing pipelines, model versioning, and canary deployments.
+- **[kroak](https://github.com/Brayantcw/kroak)**: A terminal UI for checking resource use and reading pod logs on shared Kubernetes clusters.
+- **[Model serving on EKS](https://github.com/Brayantcw/kserve_k8s_setup)**: I measured how quickly KServe and Karpenter responded to spikes in inference traffic.
+- **[Medical literature retrieval](https://github.com/Brayantcw/TFM-MDE-BRAYAN-TORRES)**: For my thesis, I used Airflow and Weaviate to search PubMed papers and synthetic patient records.
+- **[Kubernetes support agent](https://github.com/Brayantcw/Kubernetes_ai_agent)**: I connected Google ADK to a Kubernetes cluster through MCP to see how an agent would investigate a failing application.
+- **[Kubeflow on GKE](https://github.com/Brayantcw/gke-kubeflow-deployment)**: Terraform creates the cluster and Argo CD installs Kubeflow in dependency order.
 
 ## Certifications
 
@@ -132,9 +132,7 @@ Led cloud solution architecture and business development for over 100 organizati
 
 [View all my certifications on Credly →](https://www.credly.com/users/brayan-andres-torres-contreras)
 
-## Let's Connect
-
-I'm always open to discussing new projects, creative ideas, or opportunities. Whether you're planning a cloud migration, implementing your first ML pipeline, or scaling Kubernetes platforms, I'd love to connect.
+## Contact
 
 - 🌐 **Website**: [brayanto.dev](https://brayanto.dev/)
 - 🐙 **GitHub**: [@Brayantcw](https://github.com/Brayantcw)
@@ -142,14 +140,6 @@ I'm always open to discussing new projects, creative ideas, or opportunities. Wh
 - 📧 **Email**: [brayantcwork@gmail.com](mailto:brayantcwork@gmail.com)
 - 📍 **Location**: Madrid, Spain
 
-## This Blog
+## Engineering notes
 
-This blog serves as my platform for sharing practical insights about cloud architecture, DevOps, and AI engineering. Here you'll find:
-
-- Real-world case studies of cloud and Kubernetes implementations
-- Step-by-step guides for deploying AI models in production
-- Best practices for cloud infrastructure and DevSecOps
-- Terraform modules, GitOps patterns, and automation scripts
-- Lessons learned from complex cloud migrations and Big Data projects
-
-Thanks for visiting, and I look forward to our discussions about building scalable, production-grade cloud systems!
+I write about [the tools I build and the problems I run into](https://brayanto.dev/blog), from comparing CPU requests with actual usage to testing how quickly a model can serve its first prediction.
